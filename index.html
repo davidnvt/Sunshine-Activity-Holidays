@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Listening - Sunshine Activity Holidays</title>
+    <style>
+        :root {
+            --primary-blue: #0056b3;
+            --bg-light-blue: #e3f2fd;
+            --accent-orange: #ff9800;
+            --white: #ffffff;
+            --text-dark: #2c3e50;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            font-size: 13px; 
+            line-height: 1.5; 
+            color: var(--text-dark); 
+            max-width: 1100px; 
+            margin: 0 auto; 
+            padding: 0; 
+            background-color: var(--bg-light-blue); 
+        }
+
+        .header { 
+            text-align: center; 
+            padding: 12px 16px; 
+            background: var(--primary-blue); 
+            color: white; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            font-size: 0.9rem;
+        }
+        .header a { color: #ffeb3b; text-decoration: none; font-weight: 500; margin-left: 5px; }
+        .header a:hover { text-decoration: underline; }
+
+        .audio-wrapper {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #f1f8ff;
+            padding: 10px;
+            border-bottom: 3px solid var(--primary-blue);
+            text-align: center;
+        }
+        audio { width: 100%; max-width: 550px; }
+
+        .container { padding: 20px 15px; }
+
+        .question-card { 
+            background: var(--white); 
+            padding: 25px 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08); 
+            margin-bottom: 30px;
+            border-top: 6px solid var(--primary-blue);
+        }
+
+        .q-num { font-weight: 800; color: #000; font-size: 1rem; }
+
+        .input-box { 
+            border: 1.5px solid #bdc3c7; 
+            padding: 4px 10px; 
+            border-radius: 5px; 
+            width: 160px; 
+            font-weight: bold;
+            font-size: 12px;
+            color: var(--primary-blue);
+            outline: none;
+        }
+        
+        .correct { border-color: #27ae60 !important; background-color: #e8f5e9 !important; }
+        .incorrect { border-color: #e74c3c !important; background-color: #fdecea !important; }
+        .ans-show { font-size: 0.8em; color: #27ae60; font-weight: bold; margin-left: 6px; display: inline; }
+
+        .result-section { display: none; margin-top: 20px; }
+        .score-box { 
+            background: var(--primary-blue); 
+            color: white; 
+            text-align: center; 
+            padding: 12px; 
+            border-radius: 10px; 
+            font-size: 1.2rem; 
+            margin-bottom: 20px; 
+        }
+
+        .split-container { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 18px; }
+        .pane { 
+            background: white; 
+            padding: 20px; 
+            border-radius: 12px; 
+            height: 600px; 
+            overflow-y: auto; 
+            border: 1px solid #d1d9e6;
+            font-size: 12.5px;
+        }
+        .pane h3 { 
+            color: var(--primary-blue); 
+            font-size: 1.2rem;
+            position: sticky; 
+            top: 0; 
+            background: white; 
+            padding-bottom: 8px; 
+            border-bottom: 2px solid #eee; 
+            margin-top: 0; 
+            z-index: 2; 
+        }
+
+        table { width: 100%; border-collapse: collapse; font-size: 12px; }
+        th, td { border-bottom: 1px solid #eee; padding: 8px 6px; text-align: left; vertical-align: top; }
+        .ipa { color: #d35400; font-family: monospace; font-weight: bold; }
+
+        .btn-submit { 
+            display: block; 
+            width: 220px; 
+            margin: 25px auto 0; 
+            padding: 10px; 
+            background: var(--accent-orange); 
+            color: white; 
+            border: none; 
+            border-radius: 40px; 
+            font-size: 0.9rem; 
+            font-weight: bold; 
+            cursor: pointer; 
+            transition: 0.3s;
+        }
+        .btn-submit:hover { background: #e68a00; transform: scale(1.01); }
+
+        .highlight-key { background: #fff59d; font-weight: bold; padding: 0 2px; color: #c0392b; border-radius: 3px; }
+        .transcript-line { margin-bottom: 0.6em; }
+        .speaker { font-weight: 700; color: #0056b3; }
+
+        h2 { font-size: 1.4rem; margin: 0.5rem 0; }
+        h4 { font-size: 1rem; margin: 10px 0 5px; }
+        p, li { font-size: 12.5px; }
+        ul { margin-top: 5px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    📘 Nguyễn Văn Thắng — <a href="https://www.facebook.com/nvtielts/" target="_blank">facebook.com/nvtielts</a>
+</div>
+
+<div class="audio-wrapper">
+    <audio controls>
+        <source src="Sunshine Activity Holidays.mp3" type="audio/mpeg">
+        Trình duyệt không hỗ trợ audio.
+    </audio>
+</div>
+
+<div class="container">
+    <div class="question-card">
+        <h2 style="text-align: center; color: var(--primary-blue);">Sunshine Activity Holidays</h2>
+        <p><strong>PART 1 Questions 1-10</strong><br>Complete the notes below. Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p>
+
+        <div style="margin-top: 15px;">
+            <p><strong>Name(s):</strong> David William Smith; Maria Fionna Smith</p>
+            <p><strong>Contact address:</strong> <span class="q-num">1</span> <input type="text" class="input-box" id="q1" data-ans="463 Beacon"> Street, Boston, MA 02116.</p>
+            <p><strong>Home phone number:</strong> 617 742 9835</p>
+            <p><strong>Start date:</strong> Saturday, <span class="q-num">2</span> <input type="text" class="input-box" id="q2"></p>
+            <p><strong>Duration:</strong> one week</p>
+            
+            <p><strong>Activities selected:</strong> Sports:</p>
+            <ul style="list-style: none; padding-left: 5px;">
+                <li><span class="q-num">3</span> <input type="text" class="input-box" id="q3" data-ans="sailing"> (both have some experience)</li>
+                <li><span class="q-num">4</span> <input type="text" class="input-box" id="q4" data-ans="surfing"> (Maria only)</li>
+                <li>• Rock climbing (David only)</li>
+                <li>• Horse-riding (Maria is experienced, David needs to develop his <span class="q-num">5</span> <input type="text" class="input-box" id="q5" data-ans="confidence">)</li>
+                <li>• Swimming (David would like to try for the <span class="q-num">6</span> <input type="text" class="input-box" id="q6" data-ans="gold"> swimming certificate)</li>
+            </ul>
+
+            <p><strong>Indoor activities:</strong></p>
+            <ul style="list-style: none; padding-left: 5px;">
+                <li><span class="q-num">7</span> <input type="text" class="input-box" id="q7" data-ans="drama"> (David and Maria)</li>
+                <li><span class="q-num">8</span> <input type="text" class="input-box" id="q8" data-ans="cookery"> (David and Maria)</li>
+            </ul>
+
+            <p><strong>Extra requests:</strong> Equipment to be hired: a <span class="q-num">9</span> <input type="text" class="input-box" id="q9" data-ans="wetsuit"></p>
+            <p><strong>Meet children in arrival hall at</strong> <span class="q-num">10</span> <input type="text" class="input-box" id="q10" data-ans="7"> <strong>a.m.</strong></p>
+        </div>
+
+        <button class="btn-submit" onclick="checkAnswers()">NỘP BÀI & XEM TRANSCRIPT</button>
+    </div>
+
+    <div id="resultSection" class="result-section">
+        <div class="score-box" id="scoreDisplay"></div>
+        
+        <div class="split-container">
+            <!-- FULL TRANSCRIPT - chi tiết từng câu -->
+            <div class="pane">
+                <h3>🎧 Full Transcript (Sunshine Activity Holidays)</h3>
+                <div>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> Good morning, Sunshine Activity Holidays. Can I help you?</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> Hi, I’m ringing from Boston in the USA. We’re coming to the UK in the summer to visit my parents and my children want to do an activity holiday at your centre.</p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> Of course. First of all, may I take down some details? Can I have your children’s full names, please?</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> My son is David, David William Smith, and my daughter is Maria, Fionna – with two n’s – Smith.</p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> And your home address?</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> It's <span class="highlight-key">463 Beacon</span> Street, Boston, MA 02116. <strong>(Q1)</strong></p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> Thanks. And a home phone number?</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> 617 742 9835.</p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> Our courses all start on a Saturday. Which week do your children want to come?</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> They need to do a course which begins on the <span class="highlight-key">27th June</span> and finishes on the 4th of July. <strong>(Q2)</strong></p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> So that’s one week only. OK. Now, have you got any particular activities in mind for them?</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> Well, last summer the whole family went <span class="highlight-key">sailing</span> and they really enjoyed it, so I think it would be nice for them to do that again. You do that on a lake nearby, I think? <strong>(Q3)</strong></p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> That’s right.</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> And my daughter would like to try <span class="highlight-key">surfing</span>. <strong>(Q4)</strong></p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> That’s a great choice. Would your son enjoy that too?</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> He’d rather do rock climbing. He completed a two-day program last year and he really enjoyed it. Maria’s list is horse-riding... David is keen to have lessons, but he’s a bit nervous. I think he needs to build his <span class="highlight-key">confidence</span>. <strong>(Q5)</strong></p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> We can certainly help with that. Now, about swimming. I saw on your website that children can do their swimming awards during their stay.</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> Actually, what swimming certificates do you offer this year?</p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> This year we are only offering the <span class="highlight-key">gold</span> swimming certificate. <strong>(Q6)</strong></p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> That's fine. Also, David’s done a lot of <span class="highlight-key">drama</span>, so he’d like to do that. Maria is a bit shy but I think it would be good for her. Put her down for that too. <strong>(Q7)</strong></p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> OK. We’ll also be offering a new course: <span class="highlight-key">cookery</span>. <strong>(Q8)</strong></p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> Maria loves making cakes, so she’d enjoy that. And David? Actually put them both down for that.</p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> One more thing. Do they need to bring any special clothes?</p>
+                    <p class="transcript-line"><span class="speaker">Staff:</span> Just outdoor clothes. But you can hire other equipment like a <span class="highlight-key">wetsuit</span> for a small fee. <strong>(Q9)</strong></p>
+                    <p class="transcript-line"><span class="speaker">Woman:</span> Great. They'll be arriving at the airport at 6:00 a.m. We'll need to book the transfer for <span class="highlight-key">7</span> o'clock. We'll have a representative waiting in arrivals. <strong>(Q10)</strong></p>
+                    <p class="transcript-line" style="margin-top: 10px; font-style: italic; border-top: 1px solid #ddd; padding-top: 8px;">📌 All answers are clearly marked in the conversation above.</p>
+                </div>
+            </div>
+
+            <!-- Vocabulary & IPA -->
+            <div class="pane">
+                <h3>📘 Vocabulary & IPA</h3>
+                <table>
+                    <tr><th>Từ vựng</th><th>IPA</th><th>Nghĩa</th></tr>
+                    <tr><td>Sailing</td><td class="ipa">/ˈseɪlɪŋ/</td><td>Chèo thuyền buồm</td></tr>
+                    <tr><td>Surfing</td><td class="ipa">/ˈsɜːrfɪŋ/</td><td>Lướt ván</td></tr>
+                    <tr><td>Confidence</td><td class="ipa">/ˈkɒnfɪdəns/</td><td>Sự tự tin</td></tr>
+                    <tr><td>Drama</td><td class="ipa">/ˈdrɑːmə/</td><td>Kịch nghệ</td></tr>
+                    <tr><td>Cookery</td><td class="ipa">/ˈkʊkəri/</td><td>Nấu nướng (nghệ thuật ẩm thực)</td></tr>
+                    <tr><td>Wetsuit</td><td class="ipa">/ˈwetsuːt/</td><td>Đồ lặn giữ nhiệt</td></tr>
+                    <tr><td>Certificate</td><td class="ipa">/səˈtɪfɪkət/</td><td>Chứng chỉ</td></tr>
+                    <tr><td>Transfer</td><td class="ipa">/ˈtrænsfɜːr/</td><td>Dịch vụ đưa đón</td></tr>
+                </table>
+                <h4 style="margin-top: 16px;">🎯 Useful phrases</h4>
+                <p><strong>build confidence</strong>: xây dựng sự tự tin<br>
+                <strong>activity holiday</strong>: kỳ nghỉ trải nghiệm thể thao<br>
+                <strong>hire equipment</strong>: thuê thiết bị</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function checkAnswers() {
+        document.querySelectorAll('.ans-show').forEach(el => el.remove());
+        const allInputs = document.querySelectorAll('.input-box');
+        allInputs.forEach(inp => inp.classList.remove('correct', 'incorrect'));
+
+        let score = 0;
+        function showHint(inputEl, correctAns) {
+            let span = document.createElement('span');
+            span.className = 'ans-show';
+            span.innerText = ` (Key: ${correctAns})`;
+            inputEl.parentNode.insertBefore(span, inputEl.nextSibling);
+        }
+
+        // Q1
+        let q1 = document.getElementById('q1');
+        if (q1.value.trim().toLowerCase() === "463 beacon") { q1.classList.add('correct'); score++; } 
+        else { q1.classList.add('incorrect'); showHint(q1, "463 Beacon"); }
+
+        // Q2 date
+        let q2 = document.getElementById('q2');
+        let q2val = q2.value.trim().toLowerCase();
+        let validDates = ["27th june", "27 june", "june 27th", "june 27"];
+        if (validDates.includes(q2val)) { q2.classList.add('correct'); score++; } 
+        else { q2.classList.add('incorrect'); showHint(q2, "27th June"); }
+
+        // Q3 sailing
+        let q3 = document.getElementById('q3');
+        if (q3.value.trim().toLowerCase() === "sailing") { q3.classList.add('correct'); score++; } 
+        else { q3.classList.add('incorrect'); showHint(q3, "sailing"); }
+
+        // Q4 surfing
+        let q4 = document.getElementById('q4');
+        if (q4.value.trim().toLowerCase() === "surfing") { q4.classList.add('correct'); score++; } 
+        else { q4.classList.add('incorrect'); showHint(q4, "surfing"); }
+
+        // Q5 confidence
+        let q5 = document.getElementById('q5');
+        if (q5.value.trim().toLowerCase() === "confidence") { q5.classList.add('correct'); score++; } 
+        else { q5.classList.add('incorrect'); showHint(q5, "confidence"); }
+
+        // Q6 gold
+        let q6 = document.getElementById('q6');
+        if (q6.value.trim().toLowerCase() === "gold") { q6.classList.add('correct'); score++; } 
+        else { q6.classList.add('incorrect'); showHint(q6, "gold"); }
+
+        // Q7 drama
+        let q7 = document.getElementById('q7');
+        if (q7.value.trim().toLowerCase() === "drama") { q7.classList.add('correct'); score++; } 
+        else { q7.classList.add('incorrect'); showHint(q7, "drama"); }
+
+        // Q8 cookery
+        let q8 = document.getElementById('q8');
+        if (q8.value.trim().toLowerCase() === "cookery") { q8.classList.add('correct'); score++; } 
+        else { q8.classList.add('incorrect'); showHint(q8, "cookery"); }
+
+        // Q9 wetsuit
+        let q9 = document.getElementById('q9');
+        if (q9.value.trim().toLowerCase() === "wetsuit") { q9.classList.add('correct'); score++; } 
+        else { q9.classList.add('incorrect'); showHint(q9, "wetsuit"); }
+
+        // Q10: accept "7", "7:00", "7.00", "seven"
+        let q10 = document.getElementById('q10');
+        let q10val = q10.value.trim().toLowerCase();
+        let validTimes = ["7", "7:00", "7.00", "seven"];
+        if (validTimes.includes(q10val)) { 
+            q10.classList.add('correct'); 
+            score++; 
+        } else { 
+            q10.classList.add('incorrect'); 
+            showHint(q10, "7 (or 7.00 / 7:00)"); 
+        }
+
+        document.getElementById('scoreDisplay').innerHTML = `✅ Số câu đúng: ${score}/10 ✅`;
+        document.getElementById('resultSection').style.display = 'block';
+        window.scrollTo({ top: document.getElementById('resultSection').offsetTop - 70, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
